@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "Grandma, I look at numbers on a computer all day and tell my boss what they mean."
+LINE = "Grandma, I'm a data analyst: I read a company's diary of numbers and tell it which bad habits are costing it money."
 
 
 def main() -> None:
